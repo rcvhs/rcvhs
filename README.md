@@ -6,6 +6,10 @@
 
 ## 🌐 SOCIAL MEDIA
 
+<a href="https://www.linkedin.com/in/rodolfo-chaves-a58a882bb/" target="_blank">
+  <img src="https://img.shields.io/badge/LINKEDIN-ff0055?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
 <a href="mailto:rodolfochaveslim@gmail.com">
   <img src="https://img.shields.io/badge/GMAIL-ff0055?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
