@@ -1,6 +1,6 @@
 <div align="center">
 
-<h3>I'm Rodolfo Chaves, Information Technology student and Developer in progress</h3>
+<h3>I'm Rodolfo Chaves, graduating in Information Technology and a FULL STACK Dev</h3>
 
 ---
 
